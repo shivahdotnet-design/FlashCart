@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlashCart.Api/FlashCart.Api.csproj" />
+    <Project Path="src/FlashCart.Domain/FlashCart.Domain.csproj" />
+    <Project Path="src/FlashCart.Infrastructure/FlashCart.Infrastructure.csproj" />
+  </Folder>
+</Solution>
